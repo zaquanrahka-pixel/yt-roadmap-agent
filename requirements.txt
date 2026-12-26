@@ -1,0 +1,4 @@
+youtube-transcript-api
+typer
+pydantic
+python-dotenv
